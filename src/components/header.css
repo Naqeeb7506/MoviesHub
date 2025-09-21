@@ -1,0 +1,22 @@
+
+
+.heading h1 span{
+     background: linear-gradient(to right, #D6C7FF, #AB8BFF); 
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+@media (max-width:450px){
+    .header .banner{
+        width: 300px;
+    }
+    .header .banner img{
+        width: 100%;
+    }
+    .heading{
+        text-align: center;
+    }
+    .heading h1{
+        font-size: 25px;
+    }
+}

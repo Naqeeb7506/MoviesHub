@@ -1,0 +1,18 @@
+.inputField{
+    width: 500px;
+    background-color: transparent;
+    color: #A8B5DB;
+    
+    border: none;
+    outline: none;
+}
+
+.input-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #282453;
+    padding: 15px;
+    gap: 20px;
+    border-radius: 10px;
+}
